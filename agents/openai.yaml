@@ -1,0 +1,6 @@
+interface:
+  display_name: "VOC Blog Integration"
+  short_description: "Guide SSR multilingual blog integrations"
+  default_prompt: "Use $voc-blog to integrate our official website with the VOC backend blog system."
+policy:
+  allow_implicit_invocation: true
